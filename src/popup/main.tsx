@@ -236,6 +236,10 @@ function PopupApp() {
       }
 
       markStep("create", "done");
+      if (options.minimizeAfterExport) {
+        await delay(800);
+        window.close();
+      }
     } catch (error) {
       markStep("create", "error");
       setNotice(error instanceof Error ? error.message : "IPE export failed.");
