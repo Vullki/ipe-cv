@@ -16,6 +16,14 @@ IPE is a local-first Chrome Manifest V3 extension that helps users export their 
 - Chrome Web Store URL: `https://chromewebstore.google.com/detail/indeed-profile-exporter/lkhmkglminhfjhellfidjjfaknekfkbm`.
 - Launch strategy: keep the published `1.0.0` extension package stable unless a patch release is needed.
 
+## [Unreleased] - 2026-11-30
+
+### Website Analytics
+
+- Removed the hand-pasted Cloudflare Web Analytics snippet from the landing and privacy pages. Its token did not match any Web Analytics site, so it never recorded a visit.
+- Analytics now come from Cloudflare's automatic install on the `ipe-cv.com` zone (one site, set up in the dashboard), so the pages carry no analytics code of their own.
+- Website-only change; the Chrome Web Store package is untouched.
+
 ## [Unreleased] - 2026-05-29
 
 ### Launch Links
