@@ -299,7 +299,7 @@ function App() {
         <a href={githubUrl} {...externalLinkProps}>
           GitHub
         </a>
-        <span>2026 DVRK ORG</span>
+        <span>2026 VULLKI</span>
         <div style={{ flexBasis: "100%", textAlign: "center", fontSize: "11px", opacity: 0.65, marginTop: "8px" }}>
           IPE is an independent tool and is not affiliated with, endorsed by, or sponsored by Indeed.
         </div>
